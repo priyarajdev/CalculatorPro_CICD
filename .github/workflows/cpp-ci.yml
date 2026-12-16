@@ -7,6 +7,6 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Build
-        run: g++ *.cpp -o calculator.exe
+        run: g++ -std=c++17 -Iinclude src/main.cpp src/calculator.cpp -o calculator.exe
